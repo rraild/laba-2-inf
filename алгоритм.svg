@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1730" viewBox="0 0 1000 1730" role="img" aria-labelledby="title">
+<title id="title">Блок-схема алгоритма. Лабораторная № 2, вариант 8</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="black"/></marker></defs>
+<style>
+text { font: 17px 'DejaVu Sans', sans-serif; fill: black; text-anchor: middle; }
+.heading { font-size: 24px; font-weight: bold; }
+.branch { font-size: 15px; }
+.node { fill: white; stroke: black; stroke-width: 1.6; }
+.line, .edge { fill: none; stroke: black; stroke-width: 1.6; }
+.edge { marker-end: url(#arrow); }
+</style>
+<rect width="1000" height="1730" fill="white"/>
+<text class="heading" x="500" y="38">Схема алгоритма · Вариант 8</text>
+<rect class="node" x="262.5" y="62.0" width="155" height="40" rx="20.0"/>
+<text class="" x="340" y="88.0">Начало</text>
+<polygon class="node" points="196.0,122.0 500.0,122.0 484.0,174.0 180.0,174.0"/>
+<text class="" x="340" y="154.0">Ввести режим</text>
+<polygon class="node" points="340,194.0 500.0,234 340,274.0 180.0,234"/>
+<text class="" x="340" y="240.0">Режим 1 или 2?</text>
+<polygon class="node" points="616.0,208.0 920.0,208.0 904.0,260.0 600.0,260.0"/>
+<text class="" x="760" y="240.0">Вывести ошибку режима</text>
+<rect class="node" x="682.5" y="281.0" width="155" height="40" rx="20.0"/>
+<text class="" x="760" y="307.0">Конец</text>
+<polygon class="node" points="340,298.0 500.0,338 340,378.0 180.0,338"/>
+<text class="" x="340" y="344.0">Режим 1?</text>
+<rect class="node" x="600.0" y="382.0" width="320" height="52" rx="0"/>
+<text class="" x="760" y="414.0">Сгенерировать 8 чисел</text>
+<polygon class="node" points="196.0,402.0 500.0,402.0 484.0,454.0 180.0,454.0"/>
+<text class="" x="340" y="434.0">Ввести 8 чисел</text>
+<polygon class="node" points="340,476.0 500.0,516 340,556.0 180.0,516"/>
+<text x="340" y="522">Ввод корректен?</text>
+<polygon class="node" points="616.0,490.0 920.0,490.0 904.0,542.0 600.0,542.0"/>
+<text class="" x="760" y="522.0">Вывести ошибку ввода</text>
+<rect class="node" x="682.5" y="563.0" width="155" height="40" rx="20.0"/>
+<text class="" x="760" y="589.0">Конец</text>
+<polygon class="node" points="196.0,599.0 500.0,599.0 484.0,651.0 180.0,651.0"/>
+<text class="" x="340" y="620.0">Вывести исходный массив</text>
+<text class="" x="340" y="642.0">и адреса</text>
+<rect class="node" x="180.0" y="671.0" width="320" height="52" rx="0"/>
+<text class="" x="340" y="692.0">Найти первое отрицательное</text>
+<text class="" x="340" y="714.0">число обходом слева</text>
+<polygon class="node" points="340,746.0 500.0,786 340,826.0 180.0,786"/>
+<text class="" x="340" y="792.0">Первое найдено?</text>
+<polygon class="node" points="616.0,800.0 920.0,800.0 904.0,852.0 600.0,852.0"/>
+<text class="" x="760" y="821.0">Сообщить об отсутствии</text>
+<text class="" x="760" y="843.0">отрицательных чисел</text>
+<rect class="node" x="180.0" y="852.0" width="320" height="52" rx="0"/>
+<text class="" x="340" y="873.0">Найти последнее отрицательное</text>
+<text class="" x="340" y="895.0">число обходом справа</text>
+<polygon class="node" points="196.0,924.0 500.0,924.0 484.0,976.0 180.0,976.0"/>
+<text class="" x="340" y="945.0">Вывести крайние</text>
+<text class="" x="340" y="967.0">отрицательные элементы</text>
+<polygon class="node" points="340,999.0 500.0,1039 340,1079.0 180.0,1039"/>
+<text class="" x="340" y="1034.0">Между ними</text>
+<text class="" x="340" y="1056.0">есть элементы?</text>
+<polygon class="node" points="616.0,1053.0 920.0,1053.0 904.0,1105.0 600.0,1105.0"/>
+<text class="" x="760" y="1074.0">Сообщить, что между ними</text>
+<text class="" x="760" y="1096.0">нет элементов</text>
+<rect class="node" x="180.0" y="1105.0" width="320" height="52" rx="0"/>
+<text class="" x="340" y="1126.0">Найти минимум строго</text>
+<text class="" x="340" y="1148.0">между границами</text>
+<polygon class="node" points="196.0,1177.0 500.0,1177.0 484.0,1229.0 180.0,1229.0"/>
+<text class="" x="340" y="1209.0">Вывести минимум и его индекс</text>
+<rect class="node" x="180.0" y="1256.0" width="320" height="52" rx="0"/>
+<text class="" x="340" y="1288.0">i ← 0, kept ← 0</text>
+<polygon class="node" points="340,1330.0 500.0,1370 340,1410.0 180.0,1370"/>
+<text class="" x="340" y="1376.0">i &lt; 8?</text>
+<polygon class="node" points="340,1433.0 500.0,1473 340,1513.0 180.0,1473"/>
+<text class="" x="340" y="1479.0">|a[i]| &gt; 1?</text>
+<rect class="node" x="180.0" y="1537.0" width="320" height="52" rx="0"/>
+<text class="" x="340" y="1558.0">a[kept] ← a[i]</text>
+<text class="" x="340" y="1580.0">kept ← kept + 1</text>
+<rect class="node" x="180.0" y="1609.0" width="320" height="52" rx="0"/>
+<text class="" x="340" y="1641.0">i ← i + 1</text>
+<rect class="node" x="600.0" y="1424.0" width="320" height="52" rx="0"/>
+<text class="" x="760" y="1445.0">Заполнить нулями позиции</text>
+<text class="" x="760" y="1467.0">с kept до 7 включительно</text>
+<polygon class="node" points="616.0,1496.0 920.0,1496.0 904.0,1548.0 600.0,1548.0"/>
+<text class="" x="760" y="1517.0">Вывести итоговый массив</text>
+<text class="" x="760" y="1539.0">и число удалённых элементов</text>
+<rect class="node" x="682.5" y="1570.0" width="155" height="40" rx="20.0"/>
+<text class="" x="760" y="1596.0">Конец</text>
+<path class="edge" d="M340 102 V122"/>
+<path class="edge" d="M340 174 V194"/>
+<path class="edge" d="M500 234 H608"/>
+<text class="branch" x="548" y="226.0">нет</text>
+<path class="edge" d="M760 260 V281"/>
+<path class="edge" d="M340 274 V298"/>
+<text class="branch" x="363" y="292.0">да</text>
+<path class="edge" d="M500 338 H760 V382"/>
+<text class="branch" x="548" y="330.0">нет</text>
+<path class="edge" d="M340 378 V402"/>
+<text class="branch" x="364" y="395.0">да</text>
+<path class="edge" d="M340 454 V476"/>
+<path class="edge" d="M500 516 H608"/>
+<text class="branch" x="545" y="508.0">нет</text>
+<path class="edge" d="M760 542 V563"/>
+<path class="edge" d="M340 556 V599"/>
+<text class="branch" x="364" y="574.0">да</text>
+<circle class="node" cx="760" cy="462" r="13"/>
+<text x="760" y="468">А</text>
+<circle class="node" cx="135" cy="559" r="13"/>
+<text x="135" y="565">А</text>
+<path class="edge" d="M760 434 V449"/>
+<path class="line" d="M135 572 V586 H340"/>
+<circle cx="340" cy="586" r="2.7" fill="black"/>
+<path class="edge" d="M340 651 V671"/>
+<path class="edge" d="M340 723 V746"/>
+<path class="edge" d="M500 786 H760 V800"/>
+<text class="branch" x="546" y="778.0">нет</text>
+<path class="edge" d="M340 826 V852"/>
+<text class="branch" x="364" y="844.0">да</text>
+<path class="edge" d="M340 904 V924"/>
+<path class="edge" d="M340 976 V999"/>
+<path class="edge" d="M500 1039 H760 V1053"/>
+<text class="branch" x="546" y="1031.0">нет</text>
+<path class="edge" d="M340 1079 V1105"/>
+<text class="branch" x="364" y="1098.0">да</text>
+<path class="edge" d="M340 1157 V1177"/>
+<path class="edge" d="M340 1229 V1256"/>
+<path class="edge" d="M760 852 V901 H947 V1242 H610"/>
+<path class="line" d="M610 1242 H340"/>
+<path class="line" d="M752 1105 V1198 H947"/>
+<circle cx="947" cy="1198" r="2.7" fill="black"/>
+<circle cx="340" cy="1242" r="2.7" fill="black"/>
+<path class="edge" d="M340 1308 V1330"/>
+<path class="edge" d="M500 1370 H760 V1424"/>
+<text class="branch" x="545" y="1362.0">нет</text>
+<path class="edge" d="M340 1410 V1433"/>
+<text class="branch" x="364" y="1427.0">да</text>
+<path class="edge" d="M340 1513 V1537"/>
+<text class="branch" x="364" y="1530.0">да</text>
+<path class="edge" d="M500 1473 H548 V1600 H432"/>
+<path class="line" d="M432 1600 H340"/>
+<circle cx="340" cy="1600" r="2.7" fill="black"/>
+<text class="branch" x="524" y="1465.0">нет</text>
+<path class="edge" d="M340 1589 V1609"/>
+<path class="edge" d="M340 1661 V1690 H120 V1370 H180"/>
+<path class="edge" d="M760 1476 V1496"/>
+<path class="edge" d="M760 1548 V1570"/>
+</svg>
